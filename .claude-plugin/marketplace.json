@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fadawang-qa-cn",
+  "description": "最高人民法院《法答网精选答问》检索与引用。",
+  "owner": {
+    "name": "张纯熙"
+  },
+  "plugins": [
+    {
+      "name": "fadawang-qa-cn",
+      "displayName": "法答网精选答问检索",
+      "source": "./",
+      "description": "检索并准确引用最高人民法院《法答网精选答问》，作为法条与案例之外的参考。",
+      "version": "0.1.0"
+    }
+  ]
+}

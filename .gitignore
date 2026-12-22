@@ -1,0 +1,4 @@
+__pycache__/
+*.skill
+# 语料由使用者从官网自行采集，不随仓库发布
+skills/fadawang-qa/references/corpus/
